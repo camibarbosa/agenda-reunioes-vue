@@ -2,7 +2,7 @@
   "name": "agenda-vue",
   "version": "0.0.1",
   "description": "Um projeto de agenda de reuniões",
-  "productName": "Quasar App",
+  "productName": "Agenda de Reuniões",
   "author": "Camila Barbosa da Silva <camila.barbosa@crea-rj.org.br>",
   "type": "module",
   "private": true,
